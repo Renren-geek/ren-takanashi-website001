@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth"> 
+<!--スクロールがスムーズになる設定を追加しました-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>チーズアカデミー</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!--tailwindcssを読み込みました-->
+
+<body>
+<!-- HEADER箇所 -->
+    <header class="header bg-white">
+    <div class="mx-auto max-w-[1200px]">
+        <div class="border-x border-neutral-300">
+        <div class="h-24 flex items-center justify-between px-4">
+            
+            <!-- 左：ロゴ -->
+            <div class="h-12 px-6 flex items-center">
+            <img src="header_logo.png" alt="Cheese Academy Tokyo ロゴ" class="h-full object-contain">
+            </div>
+
+            <!-- 右：ナビ -->
+            <nav class="hidden md:block" aria-label="Global">
+            <ul class="flex items-center gap-[50px] py-[50px] px-[50px] text-[21px]">
+                <li><a href="#about"   class="text-neutral-800 hover:text-black">ABOUT</a></li>
+                <li><a href="#course"  class="text-neutral-800 hover:text-black">COURSE</a></li>
+                <li><a href="#news"    class="text-neutral-800 hover:text-black">NEWS</a></li>
+                <li><a href="#access"  class="text-neutral-800 hover:text-black">ACCESS</a></li>
+                <li><a href="#contact" class="text-neutral-800 hover:text-black">CONTACT</a></li>
+            </ul>
+            </nav>
+        </div>
+        </div>
+    </div>
+    </header>
+
+<!-- MAINVISUAL箇所-->
+    <section class="mainvisual">
+        <div class="mx-auto max-w-[1200px]">
+            <div class="relative h-[360px] overflow-hidden">
+                <!--↑relativeでabsoluteが動き回る範囲を指定しました↑-->
+                <img src="mainbg.png" alt="チーズアカデミー メインビジュアル" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20"></div>
+                <!--↑黒のレイヤーを入れて文字が読みやすくなるようにしました↑-->
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center">
+                    <h1 class="text-[32px] sm:text-[40px] md:text-[48px] font-semibold tracking-wide">セカイを変えるチーズを作ろう</h1>
+                    <p class="mt-[30px] text-[16px] sm:text-[24px] md:text-[32px] tracking-wide">チーズ職人養成学校「チーズアカデミーTOKYO」</p>
+                    <!--↑文字幅を少し広げました。画面サイズが小さくなるにつれて文字サイズも小さくなるようにしました↑-->
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ABOUT箇所 -->
+    <section id="about" class= "text-center">
+        <div class="mx-auto max-w-[1200px] bg-[#fafafa] pt-[60px] pb-[80px]">
+            <h2 class="text-[24px] font-bold text-[#ffdc1a] tracking-wide mb-[30px]">ABOUT</h2>
+                <p class="text-[18px] text-[#222] mb-[60px]">チーズアカデミーについて</p>
+                <div class="text-[#222] leading-relaxed text-[16px]">
+                    <p class="mb-[40px]">チーズアカデミーは、チーズ職人養成学校です。</p>
+                    <p class="mb-[40px]">
+                        チーズの素晴らしさを、自給自足を通じて、できるだけ多くの人に知っていただきたい。<br>
+                        そして、食卓にはいつもチーズがあった、あの頃の豊かな暮らしをもう一度取り戻したい。
+                    </p>
+                    <p class="mb-[40px]">
+                        そんな思いから、チーズ職人養成学校「チーズアカデミーTOKYO」は生まれました。
+                    </p>
+                    <p class="mb-[40px]">
+                        卒業後、チーズ自給自足のバックアップはもちろん、<br>
+                        チーズ職人への就職・転職もサポートします。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- 4枚画像箇所 -->
+      <div class="mx-auto max-w-[1200px]">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-0">
+          <img src="about_01.jpg" alt="ピザの写真" class="w-full h-[240px] object-cover">
+          <img src="about_02.jpg" alt="職人の写真" class="w-full h-[240px] object-cover">
+          <img src="about_03.jpg" alt="畑の写真" class="w-full h-[240px] object-cover">
+          <img src="about_04.jpg" alt="チーズ作りの写真" class="w-full h-[240px] object-cover">
+        </div>
+      </div>
+    </section>
+
+<!-- COURSE箇所 -->
+    <section id="course" class="bg-white py-[60px] text-center">
+      <div class="mx-auto">
+        <h2 class="text-[24px] font-bold text-[#222] tracking-wide mb-[30px]">COURSE</h2>
+        <p class="text-[16px] text-[#222] leading-relaxed">
+          未経験からでもスタートができるよう、カリキュラムは多くの専門家や<br>
+          現役チーズ職人のアドバイスのもと、作られました。
+        </p>
+      </div>
+    </section>
+
+ <!-- COURSE詳細 -->
+    <section id="course-detail" class="bg-white">
+      <div class="mx-auto max-w-[1200px]">
+
+        <!-- 1段目：左画像 / 右テキスト -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+        <!--デフォルトは1列、mb以上は２列にしました-->
+          <img src="course_01.jpg" alt="" class="w-full h-[320px] md:h-[480px] object-cover">
+          <div class="flex">
+            <div class="mx-auto my-auto md:ml-[50px] max-w-[480px] pt-[120px] pb-[120px]">
+              <h3 class="text-[24px] font-bold text-[#222222] mb-[40px]">本格的な農園を使った実地研修</h3>
+              <div class="text-[16px] text-[#222222]">
+                <p>チーズアカデミーでは、本格的な農園を使った実地研修を行うことができます。</p>
+                <p>プロとして活躍するチーズ職人を目指す方はもちろん、広大な環境のもとで一次産業を体験したい方にも最適です。</p>
+                <p>収穫・仕込み・熟成の一連の流れを学び、チーズづくりの下地を作る実践型の教養を目指します。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2段目：左テキスト / 右画像-->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+        <!--デフォルトは1列、mb以上は２列にしました-->
+          <div class="order-2 md:order-1 flex">
+            <!--デフォルトはテキストは下(2番目)、md以上では1番目(左)に載る-->
+            <div class="mx-auto my-auto md:mr-[50px] max-w-[480px] pt-[120px] pb-[120px]">
+              <h3 class="text-[24px] font-bold text-[#222222] mb-[40px]">必要な知識もしっかりと取得</h3>
+              <div class="text-[16px] text-[#222222]">
+                <p>衛生・品質などの基礎知識は必須。工房運営に必要な座学を体系的に学べます。</p>
+                <p>学生・社会人の両立も可能で、チーズ以外への展開も視野に入れられる基礎力を養います。</p>
+              </div>
+            </div>
+          </div>
+          <img src="course_02.jpg" alt="" class="order-1 md:order-2 w-full h-[320px] md:h-[480px] object-cover">
+           <!--デフォルトは画像は上(1番目)、md以上では2番目(右)に載る-->
+        </div>
+
+        <!-- 3段目：左画像 / 右テキスト -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+          <img src="course_03.jpg" alt="" class="w-full h-[320px] md:h-[480px] object-cover">
+          <div class="flex">
+            <div class="mx-auto my-auto md:ml-[50px] max-w-[480px] pt-[120px] pb-[120px]">
+              <h3 class="text-[24px] font-bold text-[#222222] mb-[40px]">卒業制作はテイスティング審査あり</h3>
+              <div class="text-[16px] text-[#222222]">
+                <p>講義の2ヶ月間で卒業制作を実施。卒業時にテイスティング審査があります。</p>
+                <p>一般評価に加えて講師の総評も受けられるため、作品の振り返りに最適です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+<!-- NEWS -->
+    <section id="news" class="bg-white py-[60px] text-center">
+      <div class="mx-auto max-w-[1200px] px-[30px]">
+        <h2 class="text-[24px] font-bold text-[#ffdc1a] mb-[30px]">NEWS</h2>
+        <p class="text-[18px] text-[#222222] mb-[60px]">ニュース</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[30px] justify-items-center">
+          <!-- Card -->
+          <a href="card1" class="w-[300px] hover:-translate-y-[4px]">
+            <!--マイナスy方向に4px動く(上に浮く)hoverを追加)-->
+            <img src="news_img.jpg" alt="card1" class="w-full h-[200px] object-cover mb-[30px]">
+            <p class="text-[14px] text-[#222222] mb-[24px]">2016/11/18</p>
+            <p class="text-[16px] text-[#222222] text-left">
+              チーズアカデミー卒業生のコスゲさんによる<br>
+              チーズピザをふんだんに使用した話題のピザ屋<br>
+              「Kosuge Pizza」が渋谷でオープンしました！
+            </p>
+          </a>
+
+          <a href="card2" class="w-[300px] hover:-translate-y-[4px]">
+            <!--マイナスy方向に4px動く(上に浮く)hoverを追加)-->
+            <img src="news_img.jpg" alt="card2" class="w-full h-[200px] object-cover mb-[30px]">
+            <p class="text-[14px] text-[#222222] mb-[24px]">2016/11/18</p>
+            <p class="text-[16px] text-[#222222222] text-left">
+              チーズアカデミー卒業生のコスゲさんによる<br>
+              チーズピザをふんだんに使用した話題のピザ屋<br>
+              「Kosuge Pizza」が渋谷でオープンしました！
+            </p>
+          </a>
+
+          <a href="card3" class="w-[300px] hover:-translate-y-[4px]">
+            <!--マイナスy方向に4px動く(上に浮く)hoverを追加)-->
+            <img src="news_img.jpg" alt="card3" class="w-full h-[200px] object-cover mb-[30px]">
+            <p class="text-[14px] text-[#222222] mb-[24px]">2016/11/18</p>
+            <p class="text-[16px] text-[#222222] text-left">
+              チーズアカデミー卒業生のコスゲさんによる<br>
+              チーズピザをふんだんに使用した話題のピザ屋<br>
+              「Kosuge Pizza」が渋谷でオープンしました！
+            </p>
+          </a>
+        </div>
+
+        <!-- More ボタン -->
+        <div class="py-[60px]">
+          <a href="more-button"class="inline-block w-[300px] h-[60px] leading-[60px] bg-[#ffdc1a] text-white text-[18px] hover:scale-110">
+            <!--hover時にボタンが1.1倍になるように調整-->
+            More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!--ACCESS-->
+    <section id="access" class="text-center">
+      <div class="mx-auto max-w-[1200px] bg-[#fafafa] py-[60px]">
+        <h2 class="text-[24px] font-bold text-[#222222] mb-[30px]">ACCESS</h2>
+        <p class="text-[18px] text-[#222222] mb-[60px]">会社情報</p>
+
+        <div class="w-full overflow-hidden">
+          <iframe
+            class="w-full h-[360px] md:h-[420px]"
+            src="https://www.google.com/maps?q=35.667239,139.711632&hl=ja&z=20&output=embed"
+            loading="lazy" allowfullscreen>
+            <!--loading="lazy"はスクロールして地図が画面に入ってきた時に遅延読み込みする為のもの-->
+          </iframe>
+        </div>
+
+        <div class="mx-auto max-w-[550px] mt-[60px] text-left">
+            <div class="grid grid-cols-[100px,1fr] gap-x-[50px] gap-y-[30px]">
+            <div class="text-[14px] text-neutral-600">学校名</div>
+            <div class="text-[16px]">チーズアカデミーTOKYO</div>
+
+            <div class="text-[14px] text-neutral-600">事務所所在地</div>
+            <div class="text-[16px]">
+                〒107-0061 東京都港区北青山3-5-6 青朋ビル2F
+            </div>
+
+            <div class="text-[14px] text-neutral-600">TEL</div>
+            <div class="text-[16px]">03-5413-5045</div>
+
+            <div class="text-[14px] text-neutral-600">FAX</div>
+            <div class="text-[16px]">03-5413-5046</div>
+
+            <div class="text-[14px] text-neutral-600">MAIL</div>
+            <div class="text-[16px]">
+                <a href="mail" class="underline hover:no-underline">
+                dummy@cheeseacademy.tokyo
+                </a>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CONTACT-->
+    <section id="contact" class="bg-white mt-[60px] mb-[70px] text-center">
+      <div class="mx-auto max-w-[1200px]">
+        <h2 class="text-[24px] font-bold text-[#222222] mb-[30px]">CONTACT</h2>
+        <p class="text-[18px] text-[#222222] mb-[60px]">説明会お申し込み・お問い合わせ</p>
+
+        <div class="text-[16px] leading-relaxed text-[#222222]">
+          <p class="mb-[30px]">
+            ぜひ一度、足を運んでみませんか。説明会は随時開催中です。<br>
+            その他、お問い合わせもお気軽にどうぞ。お待ちしております。
+          </p>
+          <p class="text-[14px] text-neutral-500">
+            ※チーズアカデミーは実際には存在しません。<br>
+            間違ってお問い合わせしないようご注意ください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--CONTACT FORM-->
+    <section id="contact-form" class="bg-white">
+      <div class="mx-auto max-w-[720px]">
+        <div class="border border-[#bfbfbf] bg-[#f9f9f9] p-[40px]">
+          <form action="#" method="post" class="text-left">
+            <div class="grid grid-cols-[160px,1fr] gap-x-[64px] gap-y-4">
+
+              <label for="name"  class="self-center text-[16px] text-[#222]">名前</label>
+              <input id="name"  name="name"  type="text"  required class="w-[328px] h-[36px] border border-[#cacaca] px-3 text-[16px] bg-white focus:outline-none focus:ring-2 focus:ring-yellow-300" />
+
+              <label for="kana"  class="self-center text-[16px] text-[#222]">カナ</label>
+              <input id="kana"  name="kana"  type="text"  required class="w-[328px] h-[36px] border border-[#cacaca] px-3 text-[16px] bg-white focus:outline-none focus:ring-2 focus:ring-yellow-300" />
+
+              <label for="email" class="self-center text-[16px] text-[#222]">メールアドレス</label>
+              <input id="email" name="email" type="email" required class="w-[328px] h-[36px] border border-[#cacaca] px-3 text-[16px] bg-white focus:outline-none focus:ring-2 focus:ring-yellow-300 appearance-none" />
+
+              <label for="ref" class="self-center text-[16px] text-[#222]">
+                チーズアカデミーを<br class="hidden md:block">知ったきっかけ
+              </label>
+              <select id="ref" name="ref"
+                      class="w-[328px] h-[36px] border border-[#cacaca] px-3 text-[16px] bg-white
+                             focus:outline-none focus:ring-2 focus:ring-yellow-300">
+                <option value="">選択してください</option>
+                <option>google検索</option>
+                <option>SNS</option>
+                <option>紹介</option>
+                <option>たまたま通りかかった</option>
+                <option>その他</option>
+              </select>
+
+              <div class="text-[16px] text-[#222]">
+                志望動機<br><span class="text-neutral-600 text-[14px]">※複数選択可</span>
+              </div>
+              <div class="space-y-3 text-[16px] text-[#222]">
+                <label class="flex items-center gap-3"><input type="checkbox" class="size-4 accent-yellow-400">起業をしたい</label>
+                <label class="flex items-center gap-3"><input type="checkbox" class="size-4 accent-yellow-400">チーズ系企業に就職・転職したい</label>
+                <label class="flex items-center gap-3"><input type="checkbox" class="size-4 accent-yellow-400">チーズと関わる仕事をしており、仕事に活かしたい</label>
+                <label class="flex items-center gap-3"><input type="checkbox" class="size-4 accent-yellow-400">チーズの教養を身につけたい</label>
+              </div>
+
+              <label for="detail" class="self-start text-[16px] text-[#222]">詳細</label>
+              <textarea id="detail" name="detail" rows="5"
+                        class="w-[328px] border border-[#cacaca] px-3 py-2 text-[16px] bg-white
+                               focus:outline-none focus:ring-2 focus:ring-yellow-300"></textarea>
+            </div>
+
+            <div class="mt-[30px] text-center">
+              <button type="submit"
+                      class="inline-block w-[300px] h-[60px] leading-[60px]
+                             bg-[#ffdc1a] text-white text-[18px] hover:scale-110">
+                送信
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--FOOTER-->
+  <footer class="footer mt-[140px]">
+    <div class="mx-auto max-w-[1200px]">
+        <div class="bg-[#707070] py-[30px] text-center">
+            <p class="text-white text-[14px] tracking-wide">
+            copyrights 2016 Cheeese Academy Tokyo All Rights Reserved.
+            </p>
+        </div>
+    </div>
+  </footer>
+
+</body>
+</html>
